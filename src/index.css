@@ -1,0 +1,107 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --color-dark-base: #0A0A0A;
+  --color-primary-neon: #3B82F6;
+  --color-purple-neon: #8B5CF6;
+  
+  --font-inter: 'Inter', sans-serif;
+}
+
+
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --color-dark-base: #0A0A0A;
+  --color-primary-neon: #3B82F6;
+  --color-purple-neon: #8B5CF6;
+  
+  --font-inter: 'Inter', sans-serif;
+}
+
+@layer base {
+  :root {
+    --color-bg-start: #0a0a0a;
+    --color-bg-end: #0a0a0a;
+    --color-text: #f8fafc;
+    --color-text-muted: #a1a1aa;
+    --color-primary: #3b82f6;
+    --color-primary-hover: #2563eb;
+    --color-accent: #8b5cf6;
+  }
+
+  body {
+    @apply cursor-none bg-black text-zinc-100 font-sans min-h-screen overflow-x-hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer components {
+  /* Legacy Containers for internal pages */
+  .container {
+    @apply mx-auto px-6 max-w-7xl;
+  }
+  
+  .section {
+    @apply py-24;
+  }
+
+  /* Glassmorphism Utilities */
+  .glass {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 shadow-2xl rounded-2xl transition-all duration-300;
+  }
+
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 shadow-2xl rounded-2xl p-6 transition-all duration-300;
+  }
+
+  .glass-card:hover {
+    @apply -translate-y-1 border-white/20 shadow-[0_12px_40px_rgba(0,0,0,0.5)] bg-white/10;
+  }
+
+  .glass-btn {
+    @apply inline-flex items-center gap-2 bg-white/5 backdrop-blur-md border border-white/10 text-white py-3 px-6 rounded-xl font-semibold cursor-pointer transition-all duration-300 no-underline;
+  }
+
+  .glass-btn:hover {
+    @apply bg-white/10 border-white/20 -translate-y-0.5;
+  }
+
+  .glass-btn.primary {
+    @apply bg-gradient-to-br from-blue-500/80 to-blue-700/80 border-blue-400/50;
+  }
+
+  .glass-btn.primary:hover {
+    @apply bg-gradient-to-br from-blue-500/90 to-blue-700/90 shadow-[0_0_20px_rgba(59,130,246,0.4)];
+  }
+
+  /* Legacy Grids */
+  .grid {
+    @apply grid gap-6;
+  }
+  
+  .grid-2 {
+    @apply grid-cols-1 md:grid-cols-2;
+  }
+  
+  .grid-3 {
+    @apply grid-cols-1 md:grid-cols-2 lg:grid-cols-3;
+  }
+  
+  .grid-4 {
+    @apply grid-cols-1 md:grid-cols-2 lg:grid-cols-4;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400;
+  }
+  
+  .glow-blob {
+    @apply absolute w-[400px] h-[400px] rounded-full -z-10 pointer-events-none;
+    background: radial-gradient(circle, rgba(59, 130, 246, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+  }
+}

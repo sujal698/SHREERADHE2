@@ -1,0 +1,294 @@
+PRODUCT REQUIREMENT DOCUMENT (PRD)
+Shree Radhe Enterprise Website
+
+--------------------------------------------------
+
+1. COMPANY PROFILE
+
+Company Name: Shree Radhe Enterprise  
+Industry: Manpower & Facility Services  
+Founded: 2021  
+Specialization: Government & Private Manpower Contracts  
+
+Partner Company:
+Shree Radhe Electricals
+
+--------------------------------------------------
+
+2. COMPANY DETAILS
+
+Office Address:
+M2, Shop No. 120  
+Joyos Hubtown  
+Behind New GSRTC Bus Stand  
+Gujarat, India  
+
+Contact Details:
+Phone: +91 7990760759  
+Phone: +91 9978582761  
+Email: shreeradhent24@gmail.com  
+
+Working Hours:
+Monday – Saturday: 9:00 AM – 7:00 PM  
+Sunday: Closed  
+
+--------------------------------------------------
+
+3. LEGAL & COMPLIANCE DETAILS
+
+GST Number: 24AELFS4931D1Z3  
+PF Registration Number: GJAHD2789011000  
+ESIC Registration Number: 37001345310001099  
+Labor License Number: CLRA/LINCENCE/CLRA/MHS/2023/CLL/35  
+
+--------------------------------------------------
+
+4. ISO CERTIFICATIONS
+
+ISO 26000:2010 – SRMS-080824-11IND  
+ISO 45001:2018 – UCSPL614500115  
+ISO 9001:2015 – QMS-SRE2204164  
+SA 8000:2014 – SRI080824-12IND  
+
+--------------------------------------------------
+
+5. PROJECT OVERVIEW
+
+Develop a multi-page professional website that:
+- Showcases all services clearly
+- Highlights government contract expertise
+- Displays certifications and running projects
+- Promotes partner company capabilities
+- Generates high-quality business inquiries
+- Builds trust and credibility
+
+--------------------------------------------------
+
+6. OBJECTIVES
+
+Primary Goals:
+- Generate business leads
+- Attract government tenders
+- Establish strong credibility
+
+Secondary Goals:
+- Fast-loading static website
+- SEO optimization
+- Mobile-friendly design
+
+--------------------------------------------------
+
+7. TARGET USERS
+
+- Government departments
+- Industrial companies
+- Corporate offices
+- Hospitals & institutions
+- Job seekers
+
+--------------------------------------------------
+
+8. WEBSITE TYPE
+
+Multi-page Static Website
+
+- Fast performance
+- Cost-effective
+- Easy to maintain
+
+--------------------------------------------------
+
+9. WEBSITE STRUCTURE
+
+Home Page:
+- Hero section
+- Services overview
+- Government contract highlight
+- Running projects highlight
+- ISO certifications display
+- Partner company highlight (NEW)
+- Call-to-action buttons
+
+About Us Page:
+- Company introduction
+- Established in 2021
+- Vision & mission
+- Workforce strength
+- Partner company overview (Shree Radhe Electricals)
+
+Services Pages:
+- Manpower Supply
+- Security Services
+- Housekeeping Services
+- Engineering Services
+- Canteen Services
+- Electrical support (via partner company)
+
+Government Contracts Page:
+- Government services
+- Tender participation
+- Compliance & certifications
+- Key advantages
+- Request proposal option
+
+Industries Served Page:
+- Manufacturing
+- Government sector
+- Healthcare
+- Corporate offices
+- Warehousing
+
+Running Projects Page:
+- Municipal projects
+- Government departments
+- Police & institutions
+- Offices & organizations
+
+Milestones / Certifications Page:
+
+Sections:
+1. Timeline:
+- 2021 – Company Established
+- 2022 – First Government Contract
+- 2023 – Expansion
+- 2024 – ISO Certifications
+- 2025 – Major Projects
+
+2. Certifications:
+- ISO certificates
+- Certificate numbers
+
+3. Legal Documents:
+- GST
+- PF
+- ESIC
+- Labor License
+
+4. Achievements:
+- Clients served
+- Departments worked with
+- Workforce deployed
+
+5. Download Section:
+- Company profile PDF
+- Certificates
+
+Careers Page:
+- Job listings
+- Apply via WhatsApp or Email
+
+Contact Page:
+- Address
+- Phone numbers
+- Email
+- Google Map
+- Inquiry form
+
+Testimonials Page:
+- Client feedback
+- Project highlights
+
+--------------------------------------------------
+
+10. RUNNING PROJECTS / CLIENTS
+
+Municipal Projects:
+- Dakor Nagarpalika
+- Nadiad Mahanagarpalika
+- Hubtown Mehsana Bus Terminal
+
+Government Departments:
+- Social Justice & Empowerment Department
+- Women & Child Protection (Rajpipla)
+- Narmada Water Resources Department
+- Energy & Petrochemicals Department
+- Forest & Environment Department
+- Food & Civil Supplies Department
+- Finance Department (Commercial Tax)
+- Home Department (Jail Bhavan, Ahmedabad)
+- Labour & Employment Department
+- Education Department (NCC Nadiad)
+- Health & Family Welfare Department
+- Industries & Mines Department
+- Agriculture & Cooperation Department
+- Panchayats & Rural Housing Department
+- Revenue Department (Collector Office Nadiad)
+
+Police & Law Enforcement:
+- Commissioner of Police, Vadodara
+- Superintendent of Police, Morbi
+- DSP Office, Rajpipla
+- IG Office, Gandhinagar
+
+Government Offices:
+- Collector Office Botad
+- Collector Office Morbi
+- Collector Office Vadodara
+- Department of Posts
+
+Healthcare & Institutions:
+- Morbi Hospital
+- Food & Drugs Administration
+
+Technical Institutions:
+- Regional Forensic Science Laboratory, Vadodara
+- C.U. Shah Government Polytechnic, Surendranagar
+
+--------------------------------------------------
+
+11. FEATURES
+
+- Contact form (email integration)
+- WhatsApp integration
+- Call button
+- SEO optimization
+- Fast loading website
+
+--------------------------------------------------
+
+12. TRUST & AUTHORITY
+
+- Government projects
+- ISO certifications
+- Legal compliance numbers
+- Established in 2021
+- Partner company support (Electrical services)
+
+--------------------------------------------------
+
+13. TECHNICAL REQUIREMENTS
+
+Frontend:
+- HTML / CSS / JavaScript
+OR
+- React
+
+Hosting:
+- Vercel / Netlify / Cloudflare Pages
+
+--------------------------------------------------
+
+14. UI/UX REQUIREMENTS
+
+- Clean corporate design
+- Mobile responsive
+- Easy navigation
+
+CTA Buttons:
+- Hire Manpower
+- Get Quote
+- Contact Us
+- Apply Now
+
+--------------------------------------------------
+
+15. SUCCESS METRICS
+
+- Leads generated
+- Government tender inquiries
+- Website traffic
+- Conversion rate
+
+--------------------------------------------------
+
+END OF DOCUMENT
